@@ -1,4 +1,4 @@
-# NHL Goal Celebration with Home Assistant
+# Home Assistant Add-on Setup
 
 In this guide, we will show you how to set up a fun NHL goal celebration in your Home Assistant setup. This celebration automation will trigger when your favorite NHL team scores a goal, creating a dynamic and immersive experience in your home.
 
